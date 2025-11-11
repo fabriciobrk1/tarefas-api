@@ -1,0 +1,6 @@
+@TarafeasApi_HostAddress = http://localhost:5145
+
+GET {{TarafeasApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
